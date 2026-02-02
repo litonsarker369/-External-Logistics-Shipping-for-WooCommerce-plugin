@@ -1,0 +1,188 @@
+/* Custom Logistics Shipping Admin Styles */
+
+.cls-orders-page .badge {
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.cls-orders-page .badge-new {
+    background-color: #0073aa;
+}
+
+.cls-orders-page .badge-booked {
+    background-color: #46b450;
+}
+
+.cls-orders-page .badge-in-transit {
+    background-color: #00a0d2;
+}
+
+.cls-orders-page .badge-ndr {
+    background-color: #ffb900;
+    color: #000;
+}
+
+.cls-orders-page .badge-delivered {
+    background-color: #00a32a;
+}
+
+.cls-orders-page .badge-rto {
+    background-color: #d63638;
+}
+
+.cls-orders-page .badge-returned {
+    background-color: #646970;
+}
+
+.cls-orders-page .badge-cancelled {
+    background-color: #000;
+}
+
+.cls-orders-page .button-cancel {
+    background-color: #d63638;
+    border-color: #d63638;
+    color: #fff;
+}
+
+.cls-orders-page .button-cancel:hover {
+    background-color: #a52421;
+    border-color: #a52421;
+}
+
+.cls-modal {
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.cls-modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 0;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 800px;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.cls-modal-header {
+    padding: 20px;
+    background-color: #fcfcfc;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cls-modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.cls-modal-close {
+    color: #777;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cls-modal-close:hover {
+    color: #000;
+}
+
+.cls-modal-body {
+    padding: 20px;
+}
+
+.cls-tracking-event {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.cls-tracking-event:last-child {
+    border-bottom: none;
+}
+
+.cls-tracking-event-date {
+    font-weight: 600;
+    color: #333;
+}
+
+.cls-tracking-event-location {
+    color: #666;
+    margin: 5px 0;
+}
+
+.cls-tracking-event-description {
+    color: #777;
+}
+
+.cls-courier-option {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.cls-courier-option:hover {
+    border-color: #0073aa;
+}
+
+.cls-courier-option.selected {
+    border-color: #0073aa;
+    background-color: #f5f9fd;
+}
+
+.cls-courier-option-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cls-courier-option-name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.cls-courier-option-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0073aa;
+}
+
+.cls-courier-option-details {
+    margin-top: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+.cls-courier-option-eta {
+    margin-top: 5px;
+    color: #333;
+}
+
+.cls-status-filter {
+    margin-bottom: 20px;
+}
+
+.cls-test-connection-success {
+    color: #00a32a;
+    font-weight: 600;
+}
+
+.cls-test-connection-error {
+    color: #d63638;
+    font-weight: 600;
+}
